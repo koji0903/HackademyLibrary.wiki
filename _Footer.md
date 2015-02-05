@@ -1,3 +1,1 @@
-
-***
 Hackademy powered by Hijivation
